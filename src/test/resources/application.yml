@@ -1,0 +1,6 @@
+external:
+  api:
+    jsonplaceholder:
+      base-url: ${wiremock.server.baseUrl:https://jsonplaceholder.typicode.com}
+    rickandmorty:
+      base-url: ${wiremock.server.baseUrl}/api
